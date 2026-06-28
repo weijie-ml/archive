@@ -1,0 +1,9 @@
+1_实验记录.xlsx
+2_实验记录.xlsx
+train/
+test/
+output/
+.venv/
+__pycache__/
+.DS_Store
+
